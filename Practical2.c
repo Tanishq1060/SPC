@@ -4,3 +4,4 @@ int main() {
     printf("Enter a three digit number:");
     scanf("%d%d%d",&a,&b,&c);
     printf("The number is %d%d%d\n",a,b,c);
+    printf("The sum of digits is %d\n",a+b+c);
