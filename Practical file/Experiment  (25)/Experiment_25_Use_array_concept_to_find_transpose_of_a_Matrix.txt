@@ -1,0 +1,8 @@
+Name: Tanishq Jaswal
+Roll No: 2610991060
+
+Experiment No. 25
+
+Aim: Use array concept to find transpose of a Matrix
+
+Concept Used: The transpose of a matrix swaps its rows and columns, so element A[i][j] is placed at T[j][i]. An r x c matrix becomes a c x r matrix.

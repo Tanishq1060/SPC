@@ -1,0 +1,8 @@
+Name: Tanishq Jaswal
+Roll No: 2610991060
+
+Experiment No. 7
+
+Aim: Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+
+Concept Used: Operators are symbols that perform operations on values. Arithmetic operators (+, -, *, /, %) work on numbers, and integer division truncates the fraction. Relational operators return 1 for true and 0 for false. Logical operators (&&, ||, !) combine conditions. Assignment operators such as += set and update a variable in one step. The ++ and -- operators change a value by 1; the postfix form uses the old value and the prefix form uses the new value. Bitwise operators (&, |, ^, ~, <<, >>) work on individual bits.

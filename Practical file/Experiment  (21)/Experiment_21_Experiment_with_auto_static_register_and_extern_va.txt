@@ -1,0 +1,8 @@
+Name: Tanishq Jaswal
+Roll No: 2610991060
+
+Experiment No. 21
+
+Aim: Experiment with auto, static, register, and extern variables.
+
+Concept Used: The storage class defines the lifetime and scope of a variable. auto is the default for local variables, which are created on entry to a block and destroyed on exit. static keeps its value between calls of a function. register is a request to store a variable in a CPU register, which the compiler may ignore. extern declares a variable defined in another place (for example, another file), so it can be shared.

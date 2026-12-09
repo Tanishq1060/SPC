@@ -1,0 +1,8 @@
+Name: Tanishq Jaswal
+Roll No: 2610991060
+
+Experiment No. 28
+
+Aim: Create a program to add two complex numbers using the concept of structures in C.
+
+Concept Used: A complex number has a real part and an imaginary part, written a + bi. Addition is done component by component: (a + bi) + (c + di) = (a + c) + (b + d)i. A structure with two float members holds each complex number, and a function returns the sum as a new structure.

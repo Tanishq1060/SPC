@@ -1,0 +1,8 @@
+Name: Tanishq Jaswal
+Roll No: 2610991060
+
+Experiment No. 18
+
+Aim: Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+
+Concept Used: A loop with a counter is used for the Fibonacci terms and for summing even numbers up to N (i += 2 steps through the even values). break exits the loop immediately, continue skips the rest of the current pass and moves to the next one, and goto transfers control to a labelled statement. goto is shown here for understanding only and is avoided in structured programming.

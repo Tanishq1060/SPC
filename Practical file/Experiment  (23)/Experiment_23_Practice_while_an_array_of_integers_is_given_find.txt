@@ -1,0 +1,8 @@
+Name: Tanishq Jaswal
+Roll No: 2610991060
+
+Experiment No. 23
+
+Aim: Practice: while an array of integers is given, find all duplicates in the array.
+
+Concept Used: A duplicate is a value that occurs more than once. Each element is compared with the others using nested loops. To print every duplicate only once, an element is reported only at its first occurrence, and only when it appears again later in the array.

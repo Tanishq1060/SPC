@@ -1,0 +1,8 @@
+Name: Tanishq Jaswal
+Roll No: 2610991060
+
+Experiment No. 14
+
+Aim: Implement a program to generate the Fibonacci series.
+
+Concept Used: The Fibonacci series starts with 0 and 1, and each following term is the sum of the two terms before it: 0, 1, 1, 2, 3, 5, 8, and so on. The program keeps the last two terms in variables and updates them on every pass of a for loop.

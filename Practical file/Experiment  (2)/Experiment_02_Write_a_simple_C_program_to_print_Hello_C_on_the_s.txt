@@ -1,0 +1,8 @@
+Name: Tanishq Jaswal
+Roll No: 2610991060
+
+Experiment No. 2
+
+Aim: Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+
+Concept Used: Comments document the code and are ignored by the compiler: /* ... */ for multi-line comments and // for single-line comments. main() is the entry point of every C program and returns an int status to the operating system, where 0 means success. printf() writes formatted text to the console, and \n moves the cursor to a new line.

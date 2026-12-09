@@ -1,0 +1,8 @@
+Name: Tanishq Jaswal
+Roll No: 2610991060
+
+Experiment No. 27
+
+Aim: Create a program to add two distances in inch & feet using the concept of structures.
+
+Concept Used: A structure can hold a distance as feet and inches. A function receives two structures, adds the feet and inches separately, and returns the result. Since 12 inches make 1 foot, any extra inches are converted into feet.

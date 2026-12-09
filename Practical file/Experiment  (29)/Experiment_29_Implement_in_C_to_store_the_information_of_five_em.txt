@@ -1,0 +1,8 @@
+Name: Tanishq Jaswal
+Roll No: 2610991060
+
+Experiment No. 29
+
+Aim: Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+Concept Used: An array of structures holds several records of the same type. A structure may also contain an array as a member: here salary[] is an array inside each employee record. Nested loops process both levels, the outer loop over employees and the inner loop over the monthly salaries.
